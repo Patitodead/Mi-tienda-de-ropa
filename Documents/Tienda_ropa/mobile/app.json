@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Tienda_ropa",
+    "slug": "tienda-ropa",
+    "android": {
+      "package": "com.tuapellido.tienda_ropa",
+      "adaptiveIcon": {
+        "backgroundColor": "#14284B"
+      }
+    }
+  }
+}

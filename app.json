@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Tienda_ropa",
+    "slug": "tienda-ropa",
+    "android": {
+      "package": "com.tuapellido.tienda_ropa",
+      "adaptiveIcon": {
+        "backgroundColor": "#14284B"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e9dc7e49-e2f9-4459-95a7-41dda313a93f"
+      }
+    },
+    "owner": "maditrujillo",
+    "plugins": [
+      "expo-sqlite",
+      "expo-font"
+    ]
+  }
+}

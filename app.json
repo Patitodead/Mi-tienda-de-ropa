@@ -13,6 +13,10 @@
         "projectId": "e9dc7e49-e2f9-4459-95a7-41dda313a93f"
       }
     },
-    "owner": "maditrujillo"
+    "owner": "maditrujillo",
+    "plugins": [
+      "expo-sqlite",
+      "expo-font"
+    ]
   }
 }
